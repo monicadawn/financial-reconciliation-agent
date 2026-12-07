@@ -1,0 +1,4 @@
+transaction_id,ledger,reference,amount,currency
+A,bank,R1,100.00,USD
+B,book,R1,100.00,USD
+C,bank,R2,30.00,USD
